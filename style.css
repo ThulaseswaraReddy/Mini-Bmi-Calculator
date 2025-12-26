@@ -1,0 +1,80 @@
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    background:url(body.jpeg);
+    margin-top: 110px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y:-100px;
+    
+}
+
+#heading{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    margin-bottom:20px;
+    color:white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+    font-style: italic;
+}
+#input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#name{
+    margin-top: 15px;
+    margin-bottom: 20px;
+    padding:8px 25px 8px 5px;
+    font-weight: bold;
+    width:200px;
+    cursor: pointer;
+}
+.value{
+    margin-bottom: 20px;
+    font-weight: bold;
+    padding:8px 25px 8px 5px;
+    width:200px;
+    cursor: pointer;
+}
+.value2{
+    margin-bottom: 20px;
+    font-weight: bold;
+    padding:8px 25px 8px 5px;
+    width:200px;
+    cursor: pointer;
+}
+.btn{
+    margin-bottom: 10px;
+    padding:8px 25px 5px 5px;
+    width:280px;
+    cursor: pointer;
+    font-weight:bold;
+    background-color: black;
+    color: white;
+    font-size:15px;
+    border:none;
+}
+.rebtn{
+    margin-top: 8px;
+    cursor: pointer;
+    padding:9px 3px 9px 3px;
+    width:280px;
+    background-color: red;
+    color:white;
+    border:none;
+    font-weight: bold;
+    font-size: 15px;
+}
+#result{
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 15px;
+    color:white;
+}
