@@ -3,7 +3,7 @@ A simple and responsive BMI (Body Mass Index) Calculator built using HTML, CSS, 
 This project helps users calculate their BMI based on height and weight and shows their health status,Beginner-friendly JavaScript logic.
 
 # Features
-👉Enter Name, Height (cm), and Weight (kg)
+👉Enter Name, Height (mm), and Weight (kg)
 👉Calculates BMI instantly
 👉Displays BMI category:
       =>Thin
